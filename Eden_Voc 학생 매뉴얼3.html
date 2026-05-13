@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>이든 단어장 - 앱 설치 가이드</title>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+        :root {
+            --primary: #1a5f7a;
+            --accent: #3498db;
+            --bg-color: #f4f7f9;
+            --text-main: #333333;
+            --text-sub: #666666;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100dvh;
+            padding: 20px 15px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary), #2c3e50);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+            word-break: keep-all;
+        }
+
+        .content {
+            padding: 25px 20px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            background: #ffffff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        .section-title span {
+            font-size: 24px;
+            margin-right: 8px;
+        }
+
+        .step-list {
+            list-style: none;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #475569;
+        }
+
+        .step-number {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 24px;
+            height: 24px;
+            background-color: var(--accent);
+            color: white;
+            border-radius: 50%;
+            font-size: 13px;
+            font-weight: bold;
+            margin-right: 12px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .highlight {
+            font-weight: 800;
+            color: var(--primary);
+            background: #e0f2fe;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .kakao-tip {
+            background-color: #fffbeb;
+            border-left: 5px solid #f59e0b;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .kakao-tip h3 {
+            color: #b45309;
+            font-size: 16px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .kakao-tip p {
+            font-size: 14px;
+            color: #92400e;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #f8fafc;
+            color: #94a3b8;
+            font-size: 12px;
+            font-weight: 600;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>📱 이든 단어장 앱 설치 가이드</h1>
+            <p>매번 링크를 찾을 필요 없이 바탕화면에서 터치 한 번으로 학습을 시작하세요!</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <div class="section-title">
+                    <span>🤖</span> 갤럭시 / 안드로이드 (Chrome)
+                </div>
+                <ul class="step-list">
+                    <li class="step-item">
+                        <span class="step-number">1</span>
+                        <div>크롬(Chrome) 브라우저로 <b>단어장 링크</b>에 접속해요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">2</span>
+                        <div>화면 오른쪽 위의 <span class="highlight">점 3개(⋮)</span> 모양 메뉴를 눌러요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">3</span>
+                        <div>메뉴 창에서 <span class="highlight">홈 화면에 추가</span>를 찾아서 눌러요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">4</span>
+                        <div>[추가] 버튼을 누르면 스마트폰 바탕화면에 앱이 생성됩니다!</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <span>🍎</span> 아이폰 / 아이패드 (Safari)
+                </div>
+                <ul class="step-list">
+                    <li class="step-item">
+                        <span class="step-number">1</span>
+                        <div>사파리(Safari) 브라우저로 <b>단어장 링크</b>에 접속해요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">2</span>
+                        <div>화면 아래쪽(아이패드는 주소창 옆)에 있는 <span class="highlight">공유 버튼(⬆️)</span>을 눌러요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">3</span>
+                        <div>창을 위로 살짝 올려서 <span class="highlight">홈 화면에 추가 (➕)</span>를 선택해요.</div>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-number">4</span>
+                        <div>오른쪽 위 [추가]를 누르면 바탕화면에 바로가기 아이콘이 생깁니다!</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="kakao-tip">
+                <h3>💬 카카오톡으로 접속했나요?</h3>
+                <p>
+                    카카오톡 대화방에서 링크를 바로 누르면 바탕화면 추가 기능이 보이지 않아요!<br><br>
+                    반드시 화면 오른쪽 아래의 <b>[점 3개(⋮)]</b>를 누르고 <b>[다른 브라우저로 열기]</b>를 선택한 뒤에 위의 방법을 따라 해주세요.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 미사이든학원 메타인지 단어학습법
+        </div>
+    </div>
+
+</body>
+</html>
